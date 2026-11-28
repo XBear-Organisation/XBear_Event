@@ -294,7 +294,8 @@ html[data-theme="light"] .preloader-logo {
 .theme-check-icon { display: none; }
 
 /* Hamburger */
-.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; z-index: 300; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; z-index: 300; background: none; border: 0; appearance: none; -webkit-appearance: none; color: inherit; }
+.hamburger:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .hamburger span { width: 24px; height: 2px; background: var(--ink); transition: all 0.3s ease; border-radius: 0; }
 .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .hamburger.active span:nth-child(2) { opacity: 0; }
