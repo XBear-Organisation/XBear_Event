@@ -1,0 +1,12 @@
+# Sitede kullanılmayan büyük ham dosyalar (yayına çıkmaz, depoda kalır)
+assets/videos/Xbearmediavideo2.mp4
+assets/videos/Xbearmediavideo3.mp4
+assets/videos/Xbearmediavideo6.mp4
+assets/videos/Xbearvideo2.mp4
+assets/images/reels/Xbearmedia12.png
+assets/images/reels/Xbearmedia13.png
+assets/images/reels/Xbearmedia14.png
+assets/images/reels/Xbearmedia15.png
+scripts/
+README.md
+.DS_Store

@@ -31,7 +31,7 @@ window.XBEAR_REELS = {
     { src: 'assets/videos/Xbearvideo2-web.mp4',  title: 'XBear Sinema Gecesi', orientation: 'landscape', matrix: '90cw' },
     { src: 'assets/videos/Xbearvideo3.mp4',  title: 'Üniversiteye Hoşgeldin Partisi' },
     { src: 'assets/videos/Xbearvideo4.mp4',  title: 'Üniversiteye Hoşgeldin Partisi #2' },
-    { src: 'assets/videos/Xbearvideo5.mp4',  title: 'Hallowen Party' },
+    { src: 'assets/videos/Xbearvideo5.mp4',  title: 'Halloween Party' },
     { src: 'assets/videos/Xbearvideo6.mp4',  title: 'XBear Tanıtım #2' },
     { src: 'assets/videos/Xbearvideo7.mp4',  title: 'NO1 KONSER', previewAt: 1, orientation: 'landscape' },
     { src: 'assets/videos/Xbearvideo8.mp4',  title: 'RÖPORTAJ', popupFit: 'cover', popupPosition: 'center top' },
